@@ -31,7 +31,8 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .app-shell { display: grid; grid-template-columns: 248px minmax(0, 1fr); min-height: 100vh; }
 .sidebar { position: sticky; top: 0; display: flex; flex-direction: column; height: 100vh; padding: 22px 15px 18px; color: #d4e6e9; background: linear-gradient(180deg, #0f4552, #0a3540); z-index: 20; }
 .brand { display: flex; align-items: center; gap: 11px; padding: 0 5px 25px; color: #fff; text-decoration: none; }
-.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; color: var(--teal); background: #e8f1ee; border-radius: 12px; }
+.brand-mark { display: grid; place-items: center; width: 43px; height: 43px; overflow: hidden; background: #e8f1ee; border-radius: 12px; }
+.brand-mark img { display: block; width: 39px; height: 42px; object-fit: contain; }
 .brand strong { display: block; font-size: 19px; font-weight: 600; letter-spacing: -.3px; }
 .brand strong i { margin-left: 3px; padding: 2px 5px; border-radius: 4px; background: #ffffff24; color: #d7ebee; font-size: 9px; font-style: normal; letter-spacing: .08em; }
 .brand small { display: block; margin-top: 2px; color: #9fc0c6; font-size: 11px; }
@@ -274,9 +275,9 @@ td small { margin-top: 3px; color: var(--muted); font-size: 10px; }
 }
 .welcome-logo {
   display: block;
-  width: clamp(135px, 23vw, 225px);
+  width: clamp(275px, 33vw, 360px);
   height: auto;
-  margin-bottom: 20px;
+  margin-bottom: -20px;
   filter: drop-shadow(0 10px 24px #00384455);
 }
 .welcome-content h1 {

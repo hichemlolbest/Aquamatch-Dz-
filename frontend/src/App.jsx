@@ -111,7 +111,7 @@ function App() {
     <div className="app-shell">
       <aside className={`sidebar ${menuOpen ? "open" : ""}`}>
         <a className="brand" href="#" onClick={(event) => { event.preventDefault(); setPage("overview"); }}>
-          <span className="brand-mark"><Droplets size={25} /></span>
+          <span className="brand-mark"><img src="/aquamatch-logo.png" alt="" /></span>
           <span><strong>AquaMatch <i>DZ</i></strong><small>Water reuse platform</small></span>
         </a>
         <div className="side-label">Workspace</div>
@@ -166,12 +166,7 @@ function Welcome({ onJoin }) {
       <div className="water-caustics" aria-hidden="true" />
       <WaterAnimation />
       <section className="welcome-content" aria-labelledby="welcome-title">
-        <svg className="welcome-logo" viewBox="0 0 180 190" role="img" aria-label="AquaMatch water drop logo">
-          <path d="M90 5C77 30 25 83 25 119a65 65 0 1 0 130 0C155 83 103 30 90 5Z" fill="white" />
-          <path d="M113 61c24 20 34 40 33 60a56 56 0 0 1-101 33c22 9 44 8 61-5 17-13 25-35 22-54-2-14-10-25-22-34" fill="none" stroke="#168b97" strokeWidth="9" strokeLinecap="round" />
-          <path d="M103 77c14 11 19 24 16 38-4 18-21 31-40 30-10 0-19-4-27-12 17 2 32-6 39-19 7-12 6-26-1-37" fill="none" stroke="#168b97" strokeWidth="7" strokeLinecap="round" />
-          <path d="M72 106c-10 13-11 27-4 39" fill="none" stroke="#168b97" strokeWidth="6" strokeLinecap="round" />
-        </svg>
+        <img className="welcome-logo" src="/aquamatch-welcome-logo.png" alt="AquaMatch logo" />
         <h1 id="welcome-title">Welcome to Aqua Match</h1>
         <p>AQUA DZ is an intelligent water management and sustainability platform designed to transform how Algeria monitors, manages, and protects its water resources.</p>
         <button className="welcome-join" type="button" onClick={onJoin}>Join</button>
